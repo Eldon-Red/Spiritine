@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "amarite:amarite_shard" ,
+      "count": 3
+    },
+    { "item": "minecraft:soul_sand" }
+  ],
+  "result": {
+    "item": "spiritine:spiritine",
+    "count": 3
+  }
+}

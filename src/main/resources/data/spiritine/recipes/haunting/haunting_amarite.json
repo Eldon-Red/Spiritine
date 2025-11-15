@@ -1,0 +1,9 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    { "item": "amarite:amarite_shard" }
+  ],
+  "results": [
+    { "item": "spiritine:spiritine", "count": 1 }
+  ]
+}
