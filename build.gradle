@@ -11,6 +11,7 @@ version = "$project.version+${libs.versions.minecraft.get()}"
 group = project.maven_group
 
 repositories {
+	maven { url = "https://maven.quiltmc.org/repository/release/" }
 	// Other repositories can go above or below Modrinth's. We don't need priority :)
 	exclusiveContent {
 		forRepository {
