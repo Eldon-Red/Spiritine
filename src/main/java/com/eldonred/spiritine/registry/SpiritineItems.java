@@ -13,7 +13,7 @@ public class SpiritineItems {
 	Item SPIRITINE_SHARD = (Item) SpiritineItems.REGISTRY.register("spiritine_shard",
 		new Item(new Item.Settings().rarity(Rarity.UNCOMMON)));
 	Item SPIRITINE_SICKLE = (Item) SpiritineItems.REGISTRY.register("spiritine_sickle",
-		new SpiritineSickleItem(Spiritine.SPIRITINE_MATERIAL, 6, 1.0F, new Item.Settings().rarity(Rarity.RARE)));
+		new SpiritineSickleItem(Spiritine.SPIRITINE_MATERIAL, 6, 1.4F, new Item.Settings().rarity(Rarity.RARE)));
 
 
 
