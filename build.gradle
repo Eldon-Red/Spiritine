@@ -11,6 +11,16 @@ version = "$project.version+${libs.versions.minecraft.get()}"
 group = project.maven_group
 
 repositories {
+		maven {
+			name = "Ladysnake Mods"
+			url = 'https://maven.ladysnake.org/releases'
+		}
+	maven {
+		url = "https://cursemaven.com"
+	}
+		maven {
+			url "https://maven.jamieswhiteshirt.com/libs-release"
+		}
 	// Other repositories can go above or below Modrinth's. We don't need priority :)
 	exclusiveContent {
 		forRepository {
@@ -47,7 +57,11 @@ dependencies {
 	modImplementation libs.quilt.loader
 	modImplementation libs.bundles.quilted.fabric.api
 
-	modImplementation "maven.modrinth:amarite:1.6.5-public"
+	modImplementation(libs.amarite)
+	modImplementation "io.github.llamalad7:mixinextras-fabric:0.3.2"
+	modImplementation(libs.bundles.cca)
+	modImplementation(libs.reach.entity.attributes)
+	modImplementation(libs.lodestone)
 }
 
 processResources {

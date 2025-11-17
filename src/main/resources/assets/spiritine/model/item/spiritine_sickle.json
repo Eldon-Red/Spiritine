@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spiritine:item/spiritine_sickle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mialib:third_person_left_hand": 1
+      },
+      "model": "spiritine:item/spiritine_sickle_handheld"
+    },
+    {
+      "predicate": {
+        "mialib:third_person_right_hand": 1
+      },
+      "model": "spiritine:item/spiritine_sickle_handheld"
+    },
+    {
+      "predicate": {
+        "mialib:first_person_left_hand": 1
+      },
+      "model": "spiritine:item/spiritine_sickle_handheld"
+    },
+    {
+      "predicate": {
+        "mialib:first_person_right_hand": 1
+      },
+      "model": "spiritine:item/spiritine_sickle_handheld"
+    },
+    {
+      "predicate": {
+        "mialib:fixed": 1
+      },
+      "model": "spiritine:item/spiritine_sickle_handheld"
+    }
+  ]
+}

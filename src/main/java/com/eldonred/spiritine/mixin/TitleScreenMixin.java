@@ -1,8 +1,7 @@
-package com.eldonred.spiritine.mixin
+package com.eldonred.spiritine.mixin;
 
--red.spiritine.mixin;
 
-import io.github.eldon-red.spiritine.Spiritine;
+import com.eldonred.spiritine.Spiritine;
 import net.minecraft.client.gui.screen.TitleScreen;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
