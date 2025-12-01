@@ -10,6 +10,7 @@ reach_entity_attributes = "2.3.0"
 amarite = "1.6.5-public"
 cca = "5.0.2"
 quilted_fabric_api = "4.0.0-beta.30+0.77.0-1.19.2"
+mixin_extras = "0.3.2"
 
 
 [libraries]
@@ -18,7 +19,7 @@ quilt_mappings = { module = "org.quiltmc:quilt-mappings", version.ref = "quilt_m
 quilt_loader = { module = "org.quiltmc:quilt-loader", version.ref = "quilt_loader" }
 amarite = { module = "maven.modrinth:amarite", version.ref = "amarite" }
 reach_entity_attributes = { module = "com.jamieswhiteshirt:reach-entity-attributes", version.ref = "reach_entity_attributes" }
-
+mixin_extras = { module = "com.github.LlamaLad7:MixinExtras", version.ref = "mixin_extras" }
 
 cca-base = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-base", version.ref = "cca" }
 cca-block = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-block", version.ref = "cca" }

@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " ##",
+        " G#",
+        "N  "
+    ],
+    "key": {
+        "#": {
+            "item": "spiritine:spiritine_shard"
+        },
+        "G": {
+            "item": "minecraft:gold_block"
+        },
+        "N": {
+            "item": "minecraft:netherite_sword"
+        }
+    },
+    "result": {
+        "item": "spiritine:spiritine_sickle",
+        "count": 1
+    }
+}
